@@ -12,7 +12,7 @@ I vibescoded a game called Pixel Swarm, where the player has to go around a room
 
 I did 2 runs of this experiment. The first run used medium reasoning while the second used high reasoning. Both experiments used seed 42069 for reproduciblity and gave Astra 10 attempts. However, I ran out of tokens during the high reasoning experiment, so it only ended up getting 6 attempts in. The run with medium reasoning had a best score of 18 kills, while the high reasoning run had a best score of 67 kills. To have a reference point, I trained a model with an identical architecture with Deep-Q Learning to see how vibesweighting holds up to more conventional training. The Deep-Q model took 200,000 training steps to reach a best score of 18 kills, and did not reach 67 kills at any point during a training run with 2,000,000 training steps, capping out at a record score of 43 kills across ~3000 full episodes. The vibesweighting runs held up remarkably well compared to the conventional model, and as frontier models improve, the viability of vibesweighting outside of toy models is probably going to increase as well.
 
-![High reasoning](pixel_swarm_experiments/run_20261213_013050_953463/scores.png)
+![High reasoning](pixel_swarm_experiments/run_20261213_003755_109288/scores.png)
 
 ## Cost-Effectiveness
 
