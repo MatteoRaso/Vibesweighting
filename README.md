@@ -24,12 +24,16 @@ python pixel_swarm_gpt_agent.py
 python pixel_swarm_gpt_agent.py --reasoning-effort high
 ```
 For Deep-Q Learning model:
-`python pixel_swarm_dqn.py --total-env-steps 2000000`
+```
+python pixel_swarm_dqn.py --total-env-steps 2000000
+```
 Records from my runs can be found in the `pixel_swarm_dqn_runs/` and `pixel_swarm_experiments/` directories.
 
 # How To Play Yourself
 If you want to give Pixel Swarm a try:
-`python pixel_swarm_gpt_agent.py --play-human`
+```
+python pixel_swarm_gpt_agent.py --play-human
+```
 Use WASD to move around and the arrow keys to shoot. Pick up items and try to kill 1000 enemies to win.
 
 # Shameless Self-Plug
