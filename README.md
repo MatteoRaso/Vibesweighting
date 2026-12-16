@@ -1,12 +1,12 @@
 ## A Vibesweighted AI
 
-Using GPT 6.3-Astra to write model weights as an unconventional form of training.
+Using GPT-6.3 Astra to write model weights as an unconventional form of training.
 
 ## Background
 
-A month ago, a blog post was released showing how GPT 6.2 Astra was capable of reading and writing model weights. It's worth reading the entire thing, but what caught my eye the most was experiment 5, where the authors get Astra to produce models from scratch to play Atari games without training. While fascinating, it's also pretty likely that Astra has already encountered models trained to play Atari games in its own training data, so it wasn't exactly going in blind. For the release of GPT 6.3, I decided to try out my own experiment. 
+A month ago, [a blog post was released showing how GPT-6 Astra was capable of reading and writing model weights](https://rikiyat.github.io/blog/weight-space-programming/). It's worth reading the entire thing, but what caught my eye the most was experiment 5, where the authors get Astra to produce models from scratch to play Atari games without training. While fascinating, it's also pretty likely that Astra has already encountered models trained to play Atari games in its own training data, so it wasn't exactly going in blind. For the release of GPT-6.3, I decided to try out my own experiment.
 
-I vibescoded a game called Pixel Swarm, where the player has to go around a room and shoot at enemies as they swarm in. A GPT agent is given a description of the game, a model architecture with 10k parameters, and the number of attempts it's allowed to have. Each round, GPT 6.3-Astra modifies the weights of the AI, sees how many enemies it killed (without actually getting gameplay footage), and uses this information in its next attempt. In short, it's model training via mechanical interpretation instead of gradient descent.
+I vibescoded a game called Pixel Swarm, where the player has to go around a room and shoot at enemies as they swarm in. A GPT agent is given a description of the game, a model architecture with 10k parameters, and the number of attempts it's allowed to have. Each round, GPT-6.3 Astra modifies the weights of the AI, sees how many enemies it killed (without actually getting gameplay footage), and uses this information in its next attempt. In short, it's model training via mechanical interpretation instead of gradient descent.
 
 ## Results
 
