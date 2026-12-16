@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "environment_steps": 2000000,
+  "gradient_steps": 248751,
+  "episodes_completed": 3096,
+  "mean_recent_20_episode_kills": 11.4,
+  "mean_recent_20_episode_steps": 703.7,
+  "mean_episode_steps_all_completed": 644.8966408268734,
+  "terminal_reason_counts": {
+    "player_defeated": 3096
+  },
+  "episodes_ended_by_player_defeat": 3096,
+  "episodes_ended_by_time_limit": 0,
+  "wins": 0,
+  "best_episode_kills": 43,
+  "best_20_episode_mean_kills": 16.85,
+  "final_checkpoint": "/home/matteo/Downloads/pixel_swarm/pixel_swarm_dqn_runs/dqn_20261215_020950_340211/checkpoint_final.pt",
+  "elapsed_seconds": 2067.7589346310124
+}

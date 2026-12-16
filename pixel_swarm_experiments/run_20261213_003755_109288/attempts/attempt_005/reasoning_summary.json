@@ -1,0 +1,10 @@
+{
+  "source": "Responses API reasoning.summary",
+  "summary_setting": "auto",
+  "summary_count": 2,
+  "summaries": [
+    "**Exploring movement strategies**\n\nI'm considering a new approach to control positioning in the game, focusing on stability and effective shooting. Avoiding walls while moving normally should improve my defensive strategies against enemies.",
+    "**Adjusting movement parameters**\n\nI'm focusing on adjusting movement for high accuracy when targeting nearby threats. I'll use specific weights for movement to improve performance in a dense environment while considering how to efficiently use tokens."
+  ],
+  "note": "API-provided reasoning summary, not raw private chain-of-thought."
+}

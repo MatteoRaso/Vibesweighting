@@ -1,0 +1,7 @@
+{
+  "source": "Responses API reasoning.summary",
+  "summary_setting": "auto",
+  "summary_count": 0,
+  "summaries": [],
+  "note": "API-provided reasoning summary, not raw private chain-of-thought."
+}

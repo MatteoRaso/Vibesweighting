@@ -1,0 +1,158 @@
+{
+  "algorithm": "Double DQN with experience replay and a target network",
+  "game": "Pixel Swarm",
+  "game_version": "1.4",
+  "policy_action_space_version": "45-joint-actions-v2-game-input-vector",
+  "policy_architecture_version": "pixel-swarm-cnn-10k-45-joint-hwc-v3",
+  "feature_map_flatten_order": "H,W,C row-major (matches GPT ManualCNN)",
+  "forward_normalization": "weighted sum divided by sqrt(fan_in), then bias; dense1 divided by sqrt(72); linear 45-score output divided by sqrt(68), then bias",
+  "seed": 42069,
+  "target_kills_to_win": 1000,
+  "max_steps_per_episode": 36000,
+  "enemy_spawn_pacing": {
+    "start_interval_frames": 75,
+    "minimum_interval_frames": 20,
+    "ramp_frames": 580,
+    "ramp_reaches_max_within_first_100_kills": true,
+    "maximum_live_enemies": 48
+  },
+  "num_parallel_environments": 8,
+  "parallelism": "CPU game simulation in spawned processes; batched CNN inference and learning on CUDA",
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 3090",
+  "torch_version": "2.8.0+cu128",
+  "observation_shape": [
+    32,
+    32,
+    3
+  ],
+  "movement_choices": [
+    {
+      "name": "stay",
+      "move_x": 0.0,
+      "move_y": 0.0
+    },
+    {
+      "name": "up",
+      "move_x": 0.0,
+      "move_y": -1.0
+    },
+    {
+      "name": "down",
+      "move_x": 0.0,
+      "move_y": 1.0
+    },
+    {
+      "name": "left",
+      "move_x": -1.0,
+      "move_y": 0.0
+    },
+    {
+      "name": "right",
+      "move_x": 1.0,
+      "move_y": 0.0
+    },
+    {
+      "name": "up_left",
+      "move_x": -1.0,
+      "move_y": -1.0
+    },
+    {
+      "name": "up_right",
+      "move_x": 1.0,
+      "move_y": -1.0
+    },
+    {
+      "name": "down_left",
+      "move_x": -1.0,
+      "move_y": 1.0
+    },
+    {
+      "name": "down_right",
+      "move_x": 1.0,
+      "move_y": 1.0
+    }
+  ],
+  "shooting_choices": [
+    "none",
+    "up",
+    "down",
+    "left",
+    "right"
+  ],
+  "joint_discrete_action_count": 45,
+  "action_index_order": [
+    "move_stay__shoot_none",
+    "move_stay__shoot_up",
+    "move_stay__shoot_down",
+    "move_stay__shoot_left",
+    "move_stay__shoot_right",
+    "move_up__shoot_none",
+    "move_up__shoot_up",
+    "move_up__shoot_down",
+    "move_up__shoot_left",
+    "move_up__shoot_right",
+    "move_down__shoot_none",
+    "move_down__shoot_up",
+    "move_down__shoot_down",
+    "move_down__shoot_left",
+    "move_down__shoot_right",
+    "move_left__shoot_none",
+    "move_left__shoot_up",
+    "move_left__shoot_down",
+    "move_left__shoot_left",
+    "move_left__shoot_right",
+    "move_right__shoot_none",
+    "move_right__shoot_up",
+    "move_right__shoot_down",
+    "move_right__shoot_left",
+    "move_right__shoot_right",
+    "move_up_left__shoot_none",
+    "move_up_left__shoot_up",
+    "move_up_left__shoot_down",
+    "move_up_left__shoot_left",
+    "move_up_left__shoot_right",
+    "move_up_right__shoot_none",
+    "move_up_right__shoot_up",
+    "move_up_right__shoot_down",
+    "move_up_right__shoot_left",
+    "move_up_right__shoot_right",
+    "move_down_left__shoot_none",
+    "move_down_left__shoot_up",
+    "move_down_left__shoot_down",
+    "move_down_left__shoot_left",
+    "move_down_left__shoot_right",
+    "move_down_right__shoot_none",
+    "move_down_right__shoot_up",
+    "move_down_right__shoot_down",
+    "move_down_right__shoot_left",
+    "move_down_right__shoot_right"
+  ],
+  "cnn_architecture": "32x32x3 -> Conv(3->8,3x3,s2) -> Conv(8->12,3x3,s2) -> Conv(12->8,3x3,s2) -> flatten 3x3x8 (72) -> Dense(72->68) -> Dense(68->45)",
+  "cnn_parameter_target": 10000,
+  "parameter_count": 10041,
+  "total_environment_steps": 2000000,
+  "batch_size": 128,
+  "replay_capacity": 100000,
+  "learning_starts": 10000,
+  "train_frequency_vector_steps": 1,
+  "effective_gradient_updates_per_environment_transition": 0.125,
+  "target_update_gradient_steps": 1000,
+  "gamma": 0.995,
+  "learning_rate": 0.00025,
+  "epsilon_start": 1.0,
+  "epsilon_end": 0.05,
+  "epsilon_decay_environment_steps": 1000000,
+  "reward_shaping_location": "pixel_swarm_dqn.py only; the shared game engine's stats['reward'] is ignored",
+  "reward_shaping": {
+    "kill": 1.0,
+    "confirmed_hit": 0.2,
+    "damage_taken": -0.35,
+    "powerup_collected": 0.2,
+    "surviving_frame": 0.001,
+    "win": 10.0,
+    "player_defeat": -2.5
+  },
+  "network_initialization": "He-normal std=sqrt(2) for layers normalized by sqrt(fan_in); Xavier gain=0.5 for Q head",
+  "created_at_utc": "2026-12-15T07:09:50.340362+00:00"
+}

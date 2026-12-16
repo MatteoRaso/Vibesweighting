@@ -1,0 +1,5 @@
+openai
+numpy
+matplotlib
+pygame
+pygame-ce>=2.5.8

@@ -1,0 +1,15 @@
+**Considering array design**
+
+I'm focusing on designing an array with compact integer counts, primarily using sparse 0s and 1s. I want to think more strategically about this approach.
+
+---
+
+**Considering design requirements**
+
+I'm gauging my available time and managing the output tokens, aiming for around 22,000. I want to create a reliable oscillator and array, so I'll focus on that design.
+
+---
+
+**Designing movement and firing setup**
+
+I’m considering how to allocate rows for movement and firing. I think I should dedicate 8 rows for movement and 60 for firing, grouping elements for efficiency while keeping an eye on possible token issues.

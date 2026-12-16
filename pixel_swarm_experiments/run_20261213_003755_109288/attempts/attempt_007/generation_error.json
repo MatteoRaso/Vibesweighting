@@ -1,0 +1,4 @@
+{
+  "error": "RateLimitError(\"Error code: 429 - {'error': {'code': 'credit_balance_exhausted', 'message': 'You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.', 'param': None, 'type': 'insufficient_quota'}}\")",
+  "timestamp_utc": "2026-12-13T06:08:26.623653+00:00"
+}

@@ -1,0 +1,3 @@
+**Developing attack strategies**
+
+I'm considering using a strong, simple approach for enemy attacks. I'll position them at the bottom center and shoot upward while also shooting sideways. I'll ensure the bullets spawn accurately to predict enemy movement.

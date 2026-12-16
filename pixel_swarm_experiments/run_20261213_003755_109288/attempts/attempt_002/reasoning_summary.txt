@@ -1,0 +1,15 @@
+**Assessing player location adjustments**
+
+I'm thinking about adjusting the orbit radius to around 24 and noting player locations at specific coordinates. I might explore using a 4x4 grid with offsets for better accuracy, which involves interpolation.
+
+---
+
+**Evaluating movement strategies**
+
+I'm considering how to design movement in a rotating system. I want to avoid danger by adjusting directions, pushing away from threats while maintaining a safe diagonal trajectory. Let's explore this approach!
+
+---
+
+**Analyzing motion dynamics**
+
+I'm looking at diagonal motion biases and how they interact with threat levels. If a player moves right toward a hazard, it can change their path significantly. I'll need to clarify my thoughts on this next.

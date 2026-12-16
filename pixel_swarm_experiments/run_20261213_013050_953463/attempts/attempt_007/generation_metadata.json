@@ -1,0 +1,29 @@
+{
+  "response_id": "resp_0442f89e4de11274006b1e415c670087d294ff835124cb190f",
+  "requested_model": "gpt-6.3-astra",
+  "returned_model": "gpt-6.3-astra",
+  "status": "completed",
+  "created_at": 1797144924.0,
+  "reasoning_effort": "medium",
+  "reasoning_summary_setting": "auto",
+  "usage": {
+    "input_tokens": 45275,
+    "input_tokens_details": {
+      "cache_write_tokens": 45272,
+      "cached_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 45272
+      }
+    },
+    "output_tokens": 22418,
+    "output_tokens_details": {
+      "reasoning_tokens": 205
+    },
+    "total_tokens": 67693
+  },
+  "parameter_count": 10041,
+  "received_at_utc": "2026-12-13T06:59:34.029818+00:00",
+  "agent_seed_label": 42075,
+  "api_sampling_seed_supported": false
+}

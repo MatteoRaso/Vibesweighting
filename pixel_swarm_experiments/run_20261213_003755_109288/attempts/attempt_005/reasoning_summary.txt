@@ -1,0 +1,9 @@
+**Exploring movement strategies**
+
+I'm considering a new approach to control positioning in the game, focusing on stability and effective shooting. Avoiding walls while moving normally should improve my defensive strategies against enemies.
+
+---
+
+**Adjusting movement parameters**
+
+I'm focusing on adjusting movement for high accuracy when targeting nearby threats. I'll use specific weights for movement to improve performance in a dense environment while considering how to efficiently use tokens.

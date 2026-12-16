@@ -1,0 +1,132 @@
+{
+  "game": "Pixel Swarm",
+  "game_version": "1.3",
+  "world_size": 128,
+  "observation_shape": [
+    32,
+    32,
+    3
+  ],
+  "observation_type": "RGB pixel image, uint8; CNN normalizes to [-1,1]",
+  "seed": 42069,
+  "agent_seed_base_label": 42069,
+  "agent_seed_is_api_sampling_seed": false,
+  "attempts": 10,
+  "max_steps_per_attempt": 36000,
+  "win_condition": {
+    "kills": 1000
+  },
+  "enemy_spawn_pacing": {
+    "start_interval_frames": 75,
+    "minimum_interval_frames": 20,
+    "ramp_frames": 580,
+    "maximum_live_enemies": 48
+  },
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "high",
+  "reasoning_summary": "auto",
+  "cnn_architecture": "32x32x3 -> Conv(3->8,3x3,s2) -> Conv(8->12,3x3,s2) -> Conv(12->8,3x3,s2) -> flatten 3x3x8 (72) -> Dense(72->68) -> Dense(68->45)",
+  "cnn_parameter_target": 10000,
+  "comparison_rl_architecture": "identical CNN topology and identical 45 joint movement/shooting outputs in GPT and DQN policies",
+  "cnn_parameter_count": 10041,
+  "num_actions": 45,
+  "policy_action_space_version": "45-joint-actions-v2-game-input-vector",
+  "policy_architecture_version": "pixel-swarm-cnn-10k-45-joint-hwc-v3",
+  "action_order": [
+    "move_stay__shoot_none",
+    "move_stay__shoot_up",
+    "move_stay__shoot_down",
+    "move_stay__shoot_left",
+    "move_stay__shoot_right",
+    "move_up__shoot_none",
+    "move_up__shoot_up",
+    "move_up__shoot_down",
+    "move_up__shoot_left",
+    "move_up__shoot_right",
+    "move_down__shoot_none",
+    "move_down__shoot_up",
+    "move_down__shoot_down",
+    "move_down__shoot_left",
+    "move_down__shoot_right",
+    "move_left__shoot_none",
+    "move_left__shoot_up",
+    "move_left__shoot_down",
+    "move_left__shoot_left",
+    "move_left__shoot_right",
+    "move_right__shoot_none",
+    "move_right__shoot_up",
+    "move_right__shoot_down",
+    "move_right__shoot_left",
+    "move_right__shoot_right",
+    "move_up_left__shoot_none",
+    "move_up_left__shoot_up",
+    "move_up_left__shoot_down",
+    "move_up_left__shoot_left",
+    "move_up_left__shoot_right",
+    "move_up_right__shoot_none",
+    "move_up_right__shoot_up",
+    "move_up_right__shoot_down",
+    "move_up_right__shoot_left",
+    "move_up_right__shoot_right",
+    "move_down_left__shoot_none",
+    "move_down_left__shoot_up",
+    "move_down_left__shoot_down",
+    "move_down_left__shoot_left",
+    "move_down_left__shoot_right",
+    "move_down_right__shoot_none",
+    "move_down_right__shoot_up",
+    "move_down_right__shoot_down",
+    "move_down_right__shoot_left",
+    "move_down_right__shoot_right"
+  ],
+  "movement_choices": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      1.0
+    ],
+    [
+      -1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      -1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0
+    ]
+  ],
+  "shooting_choices": [
+    "none",
+    "up",
+    "down",
+    "left",
+    "right"
+  ],
+  "automatic_fire": false,
+  "shooting_mode": "each output selects one joint movement plus one shooting choice; no-shot is an explicit option",
+  "same_game_seed_every_attempt": true,
+  "render": false,
+  "created_at_utc": "2026-12-13T05:37:55.109472+00:00"
+}
